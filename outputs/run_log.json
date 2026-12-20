@@ -1,0 +1,33 @@
+{
+  "clients_raw": 2000,
+  "properties_raw": 10000,
+  "missing_client_cells": 0,
+  "duplicate_rows": 0,
+  "duplicate_client_ids": 0,
+  "clients_clean": 2000,
+  "properties_clean": 10000,
+  "k_elbow": 5,
+  "k_silhouette_best": 3,
+  "k_final": 4,
+  "silhouette_final": 0.137450864942237,
+  "davies_bouldin_final": 1.7214788394530727,
+  "silhouette_hier_final": 0.09085973595534014,
+  "ari_kmeans_vs_hier": 0.35080223073572403,
+  "stability_ari_mean": 0.9203210820738444,
+  "persona": {
+    "1": "C4 Luxury Investors",
+    "0": "C2 First-Time Buyers",
+    "2": "No close SRS persona",
+    "3": "No close SRS persona"
+  },
+  "names": {
+    "1": "Luxury Multi-Unit Investors",
+    "0": "Younger Satisfied Buyers",
+    "2": "Younger Dissatisfied Buyers",
+    "3": "Mature Satisfied Buyers"
+  },
+  "pca_var_explained": [
+    0.2938915495286422,
+    0.16886366945585826
+  ]
+}
